@@ -7,10 +7,24 @@
 <p align="center">鸿蒙原生 VPN 与代理客户端。导入已有订阅，比较节点延迟，决定哪些连接直连、哪些走代理。</p>
 
 <p align="center">
-  <strong><a href="https://fanxu1218.github.io/appShow/apps/happyvpn/#beta">申请加入内测</a></strong> ·
-  <a href="https://fanxu1218.github.io/appShow/apps/happyvpn/#protocols">查看 31 种协议与连接类型</a> ·
+  <strong><a href="https://appgallery.huawei.com/app/detail?id=com.taoying.happyrocket">华为应用市场免费下载</a></strong> ·
+  <a href="https://fanxu1218.github.io/appShow/apps/happyvpn/">中文官网</a> ·
+  <a href="https://fanxu1218.github.io/appShow/apps/happyvpn/en/">English website</a>
+</p>
+
+<p align="center">
+  <a href="https://t.me/HappyVPN_HarmonyOS">Telegram 官方频道</a> ·
+  <a href="https://t.me/+H_LrZd5-z5RkZDQ9">Telegram 交流群</a> ·
   <a href="https://github.com/fanxu1218/HappVpnOpen/issues">问题反馈</a>
 </p>
+
+## 下载与使用
+
+HappyVPN 正式版已在华为应用市场上架，**目前仅在中国大陆以外的地区提供下载**。请自备订阅、节点或服务器配置，HappyVPN 不提供节点服务。
+
+1. 在兼容的鸿蒙设备上打开华为应用市场，搜索 **HappyVPN** 并安装。也可以用鸿蒙设备扫描[官网的下载二维码](https://fanxu1218.github.io/appShow/apps/happyvpn/#download)。
+2. 在首页点「导入订阅或配置文件」，扫码、粘贴订阅链接或打开本地配置文件。
+3. 选好节点，打开连接开关。首次连接时按系统提示授权 VPN。
 
 ## 界面预览
 
@@ -25,10 +39,12 @@
 - **按规则分流。** 支持规则、全局和直连模式。可以按域名指定出口，也可以选择哪些应用使用 VPN。在数据页查看活动连接和流量统计，核对实际走向。
 - **连接不同类型的网络。** 除了 Shadowsocks、VLESS、Trojan 和 Hysteria 2 等代理协议，还可以导入 OpenVPN 配置，或使用 WireGuard 和 Tailscale 接入自己的网络。
 
-## 如何体验
+[查看全部 31 种协议与连接类型](https://fanxu1218.github.io/appShow/apps/happyvpn/#protocols)
 
-HappyVPN 目前开放内测。通过官网发送申请，附上设备型号和 HarmonyOS 版本。收到资格确认后，用申请时填写的华为帐号打开页面上的应用市场邀请即可加入。[前往内测申请页](https://fanxu1218.github.io/appShow/apps/happyvpn/#beta)
+## 社区与反馈
 
-首次使用时，在首页点「导入」，添加自己的订阅或配置文件。启用配置后，返回首页选择节点并打开连接开关。
+- [Telegram 官方频道](https://t.me/HappyVPN_HarmonyOS) · 获取版本更新、公告和使用教程。
+- [Telegram 交流群](https://t.me/+H_LrZd5-z5RkZDQ9) · 交流使用经验、提问和分享建议。
+- [GitHub Issues](https://github.com/fanxu1218/HappVpnOpen/issues) · 报告问题时，请附上设备型号、HarmonyOS 版本、HappyVPN 版本和复现步骤。请勿公开订阅链接、账号密码、私钥或未脱敏的日志。
 
-HappyVPN 是闭源软件，本仓库用于产品介绍和使用反馈。反馈连接问题时，请附上设备型号、系统版本和复现步骤，并隐去订阅地址与凭据。[提交反馈](https://github.com/fanxu1218/HappVpnOpen/issues) · [隐私政策](https://agreement-drcn.hispace.dbankcloud.cn/index.html?lang=zh&agreementId=2092769435386434816)
+HappyVPN 是闭源软件，本仓库用于产品介绍和使用反馈。[隐私政策](https://agreement-drcn.hispace.dbankcloud.cn/index.html?lang=zh&agreementId=2092769435386434816) · [第三方开源声明](https://fanxu1218.github.io/appShow/apps/happyvpn/open-source/)
