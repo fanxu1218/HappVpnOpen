@@ -1,0 +1,2 @@
+3be8353e6f03184b1b70187999924013adc48766d69ec84013fcd12b8f117f79  HappyVPN-PC-arm64-v8a-unsigned.hap
+bba3ba3b3ed61f0de41097f2fe186e62a40307e32a60699713cb0818be3bfd8b  HappyVPN-PC-x86_64-unsigned.hap
