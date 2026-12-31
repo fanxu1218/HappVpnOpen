@@ -28,7 +28,11 @@ HappyVPN 正式版已在华为应用市场上架，**目前仅在中国大陆以
 
 ### 鸿蒙 PC / 2in1
 
-日常使用请下载 [Developer ID 安装版](https://github.com/fanxu1218/HappVpnOpen/releases/latest)，解压 ZIP 后双击 `.app` 安装。此版本支持应用内更新。
+**[下载 ARM64 安装包（.app，56.17 MiB）](https://raw.githubusercontent.com/fanxu1218/HappVpnOpen/main/HappyVPN-PC-arm64.app)** · 2.1.0（1000310） · [SHA-256 校验值](SHA256SUMS.txt)
+
+适用于支持 Developer ID 本地安装的 ARM64 鸿蒙电脑。下载后双击 `HappyVPN-PC-arm64.app`，按系统提示安装，无需解压或自行签名。
+
+需要 x86_64 支持时，请下载 [双架构安装版（ZIP）](https://github.com/fanxu1218/HappVpnOpen/releases/latest)，解压后双击 `.app`。两种安装包均使用同一 Developer ID 签名，支持应用内更新。
 
 如需自行签名，按设备架构下载 **2.1.0（1000310）未签名 HAP**，签名前请核对 [SHA-256 校验值](SHA256SUMS.txt)。
 
@@ -60,4 +64,4 @@ HappyVPN 正式版已在华为应用市场上架，**目前仅在中国大陆以
 - [Telegram 交流群](https://t.me/+H_LrZd5-z5RkZDQ9) · 交流使用经验、提问和分享建议。
 - [GitHub Issues](https://github.com/fanxu1218/HappVpnOpen/issues) · 报告问题时，请附上设备型号、HarmonyOS 版本、HappyVPN 版本和复现步骤。请勿公开订阅链接、账号密码、私钥或未脱敏的日志。
 
-HappyVPN 是闭源软件，本仓库提供产品介绍、鸿蒙 PC 自签包下载和使用反馈入口。[隐私政策](https://agreement-drcn.hispace.dbankcloud.cn/index.html?lang=zh&agreementId=2092769435386434816) · [第三方开源声明](https://fanxu1218.github.io/appShow/apps/happyvpn/open-source/)
+HappyVPN 是闭源软件，本仓库提供产品介绍、鸿蒙 PC 安装包下载和使用反馈入口。[隐私政策](https://agreement-drcn.hispace.dbankcloud.cn/index.html?lang=zh&agreementId=2092769435386434816) · [第三方开源声明](https://fanxu1218.github.io/appShow/apps/happyvpn/open-source/)
